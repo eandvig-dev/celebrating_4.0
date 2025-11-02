@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CELEBRATING 4.0 Festival — Masseria Capece</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* small custom styles to complement Tailwind */
+    body { font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+    .hero-bg { background-image: linear-gradient(180deg, rgba(245,241,233,0.85), rgba(236,232,222,0.85)); }
+    .soft-stone { background: linear-gradient(180deg,#fbf8f3 0%, #f3efe7 100%); }
+    .card-shadow { box-shadow: 0 8px 30px rgba(20,20,20,0.08); }
+  </style>
+</head>
+<body class="antialiased text-slate-800">
+
+<!--
+  📌 Quick edits: change the variables in the <script id="settings"> block below.
+  - eventTitle, subTitle, dates, retreatDates, locationName, address, masseriaUrl
+  - googleFormEmbedUrl: if you get the form's embed snippet from Google Forms (Send → < > embed), copy the src value here.
+  - musicUrl: replace with a hosted mp3 URL or path to a local file (autoplay may be blocked by browsers).
+-->
+
+<script id="settings" type="application/json">
+{
+  "eventTitle": "CELEBRATING 4.0 Festival",
+  "subTitle": "A celebration among the olive trees",
+  "dates": "11–13 September 2026",
+  "retreatDates": "13–16 September 2026 (Yoga Retreat)",
+  "locationName": "Masseria Capece",
+  "address": "Contrade Capece, Cisternino, BR, Italy",
+  "masseriaUrl": "https://www.masseriacapece.com",
+  "googleFormEmbedUrl": "https://docs.google.com/forms/d/e/xV1E7UXkG9ZrKuxF8/viewform?embedded=true",
+  "musicUrl": "music.mp3"
+}
+</script>
+
+<header class="hero-bg py-12 lg:py-20">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="flex flex-col lg:flex-row items-center gap-8">
+      <div class="flex-1">
+        <h1 id="page-title" class="text-4xl md:text-5xl font-extrabold tracking-tight">CELEBRATING 4.0 Festival</h1>
+        <p id="page-sub" class="mt-3 text-lg md:text-xl text-slate-700">A celebration among the olive trees</p>
+
+        <div class="mt-6 flex flex-wrap gap-3 items-center">
+          <a id="masseria-link" target="_blank" rel="noopener noreferrer" class="inline-block bg-olive-600 hover:bg-olive-700 text-white px-4 py-2 rounded-lg shadow card-shadow" href="#">Visit Masseria</a>
+          <span class="px-3 py-1 rounded-md text-sm bg-white/60"> <strong id="dates">11–13 September 2026</strong> • Masseria Capece</span>
+        </div>
+
+        <p class="mt-6 text-slate-600">A weekend of joy, music and connection — a birthday celebration set in a sun-kissed masseria surrounded by ancient olive trees and views stretching to the Adriatic. Let me know if I have missed anything or anyone special that you plan to bring to the party 🌟</p>
+
+        <div class="mt-6 flex gap-3">
+          <a href="#rsvp" class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-amber-400 text-slate-900 font-medium shadow">RSVP</a>
+          <a target="_blank" rel="noopener noreferrer" id="map-link" href="#" class="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-white border">View on map</a>
+        </div>
+      </div>
+
+      <div class="w-full lg:w-96 rounded-xl overflow-hidden card-shadow">
+        <img id="hero-photo" src="/mnt/data/IMG_3209.jpeg" alt="Masseria Capece inspiration" class="w-full h-72 object-cover" />
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="max-w-5xl mx-auto px-6 -mt-6">
+  <section class="bg-white rounded-2xl p-6 card-shadow">
+    <div class="grid lg:grid-cols-3 gap-6">
+      <div class="lg:col-span-2">
+        <h2 class="text-2xl font-semibold">Event Details</h2>
+        <p class="mt-3 text-slate-700 leading-relaxed">You are invited to a weekend of light, smiles and dance in Puglia. The Masseria is located less than 1 hour from Bari and Brindisi airports, both with direct flights from many European capitals. There are also direct flights from Oslo to Naples (the Masseria is ~3.5 hours from Naples). There isn’t room for everyone to stay at the Masseria, but there are other masserias and villas in the area. I hope some of you will extend your stay to explore Puglia, with its Trullis, turquoise beaches, ceramics, and delicious food and wine!</p>
+
+        <div class="mt-6 grid md:grid-cols-2 gap-4">
+          <div class="p-4 rounded-lg soft-stone">
+            <h3 class="font-semibold">Schedule</h3>
+            <ul class="mt-3 text-slate-700 space-y-2">
+              <li><strong>Friday — The Dinner (11 Sept)</strong> — Dinner under the stars with traditional Italian delicacies and local wine.</li>
+              <li><strong>Saturday — The Festival (12 Sept)</strong> — Early afternoon: masseria turns into a playground of rhythm and color. Dance until sunrise beneath the olive trees.</li>
+              <li><strong>Yoga Retreat (13–16 Sept)</strong> — Three days of yoga, two sessions a day, mindful practice and shared time at the Masseria.</li>
+            </ul>
+          </div>
+
+          <div class="p-4 rounded-lg soft-stone">
+            <h3 class="font-semibold">Practical Info</h3>
+            <p class="mt-3 text-slate-700">Address: <span id="address">Contrade Capece, Cisternino, BR, Italy</span></p>
+            <p class="text-sm mt-2 text-slate-600">More info & travel tips will be shared as we move closer to the date. Here's a list of local suggestions: <a target="_blank" rel="noopener noreferrer" href="https://maps.app.goo.gl/wzEYhm4oUcGAveWz5?g_st=i" class="underline">Puglia · Elisabeth</a>.</p>
+          </div>
+        </div>
+
+        <h3 class="mt-6 font-semibold">Photos & Inspiration</h3>
+        <div class="mt-3 grid grid-cols-2 gap-3">
+          <img src="/mnt/data/IMG_3202.png" alt="festival lights" class="w-full h-40 object-cover rounded-lg" />
+          <img src="/mnt/data/IMG_3215.jpeg" alt="boho embroidery" class="w-full h-40 object-cover rounded-lg" />
+        </div>
+      </div>
+
+      <aside class="p-4 border rounded-lg">
+        <h4 class="font-semibold">Location</h4>
+        <p class="text-sm mt-2 text-slate-700">Masseria Capece</p>
+        <p class="text-sm text-slate-600 mt-1">Contrade Capece, Cisternino, BR, Italy</p>
+        <a id="masseria-website" target="_blank" rel="noopener noreferrer" href="https://www.masseriacapece.com" class="mt-4 inline-block underline">Website</a>
+
+        <div class="mt-6">
+          <h5 class="font-medium">Travel tips</h5>
+          <ul class="mt-2 text-sm text-slate-700 space-y-1">
+            <li>Nearest airports: Bari (BRI) and Brindisi (BDS).</li>
+            <li>From Naples there are direct flights from Oslo and others; travel time ~3.5 hrs by car.</li>
+          </ul>
+        </div>
+
+      </aside>
+    </div>
+  </section>
+
+  <section id="rsvp" class="mt-6 bg-white rounded-2xl p-6 card-shadow">
+    <h2 class="text-2xl font-semibold">RSVP</h2>
+    <p class="mt-2 text-slate-700">Please RSVP via the embedded Google Form below. Responses will be stored in a Google Sheet connected to the form and sent to your Gmail (if you have notifications enabled in Google Forms).</p>
+
+    <div class="mt-4 grid lg:grid-cols-2 gap-6">
+      <div>
+        <div class="w-full h-[700px] bg-gray-50 rounded-lg overflow-hidden border">
+          <!-- Google Form embed (fallback link provided below if the embed doesn't load) -->
+          <iframe id="gform" src="" frameborder="0" class="w-full h-full">Loading…</iframe>
+        </div>
+
+        <p class="mt-3 text-sm text-slate-600">If the form doesn't load here, <a id="gform-link" target="_blank" rel="noopener noreferrer" href="#" class="underline">open the RSVP form in a new tab</a>.</p>
+      </div>
+
+      <div class="p-4 rounded-lg soft-stone">
+        <h3 class="font-semibold">What we'll ask</h3>
+        <ul class="mt-3 text-slate-700 space-y-2">
+          <li>Full name and email</li>
+          <li>Attendance (Yes / No / Maybe)</li>
+          <li>Number of guests (+1)</li>
+          <li>Interest in the Yoga Retreat (Yes / No / Maybe)</li>
+          <li>Any dietary needs or messages</li>
+        </ul>
+
+        <p class="mt-4 text-sm text-slate-600">I will also receive a copy of responses in the connected Google Sheet. If you need any changes to the form itself (extra questions, mandatory fields), edit the Google Form and changes will appear here automatically.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mt-6 text-center py-8">
+    <p class="text-sm text-slate-600">© Celebrating 4.0 — For questions email <a href="mailto:e.andvit@gmail.com" class="underline">e.andvit@gmail.com</a></p>
+  </section>
+</main>
+
+<footer class="fixed bottom-4 right-4 bg-white/80 p-3 rounded-full shadow">
+  <button id="music-toggle" class="flex items-center gap-2 px-3 py-2 rounded-full bg-amber-100">▶️ <span id="music-label" class="text-sm">Play music</span></button>
+</footer>
+
+<!-- Audio element (replace music.mp3 with your hosted file) -->
+<audio id="bg-music" loop preload="none">
+  <source src="music.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<script>
+// Apply the quick-edit settings from the JSON block above
+const settings = JSON.parse(document.getElementById('settings').textContent);
+document.getElementById('page-title').textContent = settings.eventTitle;
+document.getElementById('page-sub').textContent = settings.subTitle;
+document.getElementById('dates').textContent = settings.dates;
+
+document.getElementById('address').textContent = settings.address;
+const masseriaLink = document.getElementById('masseria-link');
+masseriaLink.href = settings.masseriaUrl;
+document.getElementById('masseria-website').href = settings.masseriaUrl;
+
+document.getElementById('map-link').href = "https://www.google.com/maps/place/40.7940743,17.4136056";
+// Google Form embed
+const gform = document.getElementById('gform');
+const gformLink = document.getElementById('gform-link');
+const embedUrl = settings.googleFormEmbedUrl || '';
+if (embedUrl) {
+  gform.src = embedUrl;
+  gformLink.href = embedUrl.replace('/viewform?embedded=true','');
+} else {
+  gform.src = 'about:blank';
+  gformLink.href = '#';
+}
+
+// Music handling
+const music = document.getElementById('bg-music');
+const musicToggle = document.getElementById('music-toggle');
+const musicLabel = document.getElementById('music-label');
+if (settings.musicUrl) {
+  music.querySelector('source').src = settings.musicUrl;
+  music.load();
+}
+let playing = false;
+musicToggle.addEventListener('click', ()=>{
+  if (!playing) {
+    music.play().catch(()=>{
+      // autoplay blocked — update label
+      musicLabel.textContent = 'Play music';
+    });
+    musicLabel.textContent = 'Pause music';
+    playing = true;
+  } else {
+    music.pause();
+    musicLabel.textContent = 'Play music';
+    playing = false;
+  }
+});
+
+// small accessibility: allow keyboard toggle
+musicToggle.addEventListener('keyup', (e)=>{ if (e.key === 'Enter') musicToggle.click(); });
+
+</script>
+
+</body>
+</html>
